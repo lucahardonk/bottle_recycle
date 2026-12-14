@@ -10,7 +10,7 @@ A Recreator 3D MK6 "Fun Size" machine that I built to turn PET drink bottles int
 
 ![Bottle Recycle poster: cut, form and wind, from PET bottle to filament](project_poster.png)
 
-▶️ [Watch the machine running](media/recycler_demo.mp4)
+▶️ [Watch the machine running](https://youtube.com/shorts/fKzB53I-jQc?feature=share)
 
 ## 📚 Contents
 
